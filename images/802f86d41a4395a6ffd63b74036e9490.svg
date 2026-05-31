@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.09 24.09">
+  <g id="icon-1">
+    <path d="m12.05,0C5.4,0,0,5.39,0,12.04s5.4,12.05,12.05,12.05,12.04-5.39,12.04-12.05S18.7,0,12.05,0Z" style="fill: #000; fill-rule: evenodd; stroke-width: 0px;"/>
+    <path d="m17.13,19.23H6.97c-1.16,0-2.09-.94-2.09-2.09V6.97c0-1.16.94-2.09,2.09-2.09h10.16c1.16,0,2.09.94,2.09,2.09v10.16c0,1.16-.94,2.1-2.09,2.1Z" style="fill: #fff; stroke-width: 0px;"/>
+    <g>
+      <circle cx="12.04" cy="12.05" r=".8" style="fill: none; stroke: #fff; stroke-miterlimit: 10; stroke-width: .992px;"/>
+      <circle cx="12.04" cy="12.05" r="1.56" style="fill: none; isolation: isolate; opacity: .833; stroke: #eef7da; stroke-miterlimit: 10; stroke-width: .855px;"/>
+      <circle cx="12.04" cy="12.05" r="2.86" style="fill: none; isolation: isolate; opacity: .667; stroke: #def1b7; stroke-miterlimit: 10; stroke-width: .718px;"/>
+      <circle cx="12.04" cy="12.05" r="4.24" style="fill: none; isolation: isolate; opacity: .5; stroke: #cdea93; stroke-miterlimit: 10; stroke-width: .581px;"/>
+      <circle cx="12.04" cy="12.05" r="5.63" style="fill: none; isolation: isolate; opacity: .333; stroke: #bbe36f; stroke-miterlimit: 10; stroke-width: .444px;"/>
+      <circle cx="12.04" cy="12.05" r="7.04" style="fill: none; isolation: isolate; opacity: .167; stroke: #a8dc47; stroke-miterlimit: 10; stroke-width: .307px;"/>
+      <circle cx="12.04" cy="12.05" r="8.44" style="fill: none; stroke: rgba(147, 213, 0, 0); stroke-miterlimit: 10; stroke-width: .17px;"/>
+    </g>
+  </g>
+</svg>

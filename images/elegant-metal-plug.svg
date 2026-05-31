@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 17.01 17.01">
+  <defs>
+    <linearGradient id="_未命名的渐变" data-name="未命名的渐变" x1="-.105" y1="811.455" x2="12.808" y2="807.61" gradientTransform="translate(0 817.4) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".006" stop-color="#dbd3ba"/>
+      <stop offset=".165" stop-color="#b6b09b"/>
+      <stop offset=".399" stop-color="#fbf1d3"/>
+      <stop offset=".403" stop-color="#fcf2d4"/>
+      <stop offset=".622" stop-color="#f0e7cb"/>
+      <stop offset=".717" stop-color="#eae1c6"/>
+      <stop offset="1" stop-color="#bdb6a1"/>
+    </linearGradient>
+  </defs>
+  <g id="icon-3">
+    <path d="m17.01,8.51c0,4.7-3.81,8.5-8.51,8.5S0,13.21,0,8.51,3.81,0,8.5,0s8.51,3.81,8.51,8.51Z" style="fill: #000; stroke-width: 0px;"/>
+    <path d="m15.6,8.51c0,3.92-3.17,7.09-7.09,7.09S1.42,12.43,1.42,8.51,4.59,1.42,8.51,1.42s7.09,3.17,7.09,7.09Z" style="fill: url(#_未命名的渐变); stroke-width: 0px;"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -oP '.{0,100}created\\\\\\(\\\\\\).{0,200}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index_1.js)",
+      "Bash(grep -oP '.{0,100}beforeCreate\\\\\\(\\\\\\).{0,200}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index_1.js)",
+      "Bash(grep -oP '.{0,100}ACTIVE_SITE.{0,200}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index_1.js)",
+      "Bash(grep -oP '.{0,100}ACTIVE_SITE.{0,200}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index.js)",
+      "Bash(grep -oP '.{0,50}new Vue\\\\\\({el.{0,100}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index_1.js)",
+      "Bash(grep -oE '.{0,50}new Vue\\\\\\(\\\\{el.{0,100}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index_1.js)",
+      "Bash(grep -oE '.{0,200}new Vue\\\\\\(\\\\{el:\"#app\".{0,500}' /Users/kelsondias/Downloads/saveweb2zip-com-ng-oraimo-com/js/index.js)",
+      "Bash(python3)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
